@@ -8,3 +8,7 @@ Se trabajará con los siguientes tipos de servicios
 - De infraestructura: Ofrecen funcionalidades relacionadas con la infraestructura tecnológica subyacente, como servicios de autenticación, autorización, gestión de sesiones, registro y supervisión. 
 ### Interfaces requeridas***
 Cada servicio deberá comunicarse a través del estandar REST
+### Modelo de información semántica de alto nivel
+La aplicación necesita guardar un registro de sus usuarios (Nombre, correo, contraseña) y el nivel de privilegios. Además, la aplicación debe guardar las reservaciones por usuario y un menu del local.
+Puede que se necesite compartir el nivel de privilegio del usuario entre los diferentes servicios, como por ejemplo entre el sistema de reserva y el sistema de registro de usuarios.
+### Inventario inicial de servicios
