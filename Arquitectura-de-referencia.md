@@ -19,3 +19,5 @@ Puede que se necesite compartir el nivel de privilegio del usuario entre los dif
 - De presentación: El fronten despliega una interfaz con la que el usuario interactua.
 ![Servicios_RESTaurant_2 0 drawio](https://github.com/Yorbre25/P3SOA_MY_RESTaurant_2.0/assets/62673860/0b5463ef-31ad-4cf7-9d79-e7a89701f4f3)
 
+### Modelo comercial de alto nivel
+
