@@ -18,6 +18,13 @@ Puede que se necesite compartir el nivel de privilegio del usuario entre los dif
 - De infraestructura: En este caso el servicio de autentificación se encarga del inicio de sesión y la autoización de acceso de los usuarios
 - De presentación: El fronten despliega una interfaz con la que el usuario interactua.
 ![Servicios_RESTaurant_2 0 drawio](https://github.com/Yorbre25/P3SOA_MY_RESTaurant_2.0/assets/62673860/0b5463ef-31ad-4cf7-9d79-e7a89701f4f3)
-
 ### Modelo comercial de alto nivel
-
+A continuación se esquematizan las principales funciones del sistema
+![ModeloComercial drawio](https://github.com/Yorbre25/P3SOA_MY_RESTaurant_2.0/assets/62673860/cf2ca238-064b-4697-afcf-9cd6d92b7300)
+### Proceso de identificación, especificación y diseño de servicios
+### Proceso del ciclo de vida de la arquitectura
+El ciclo de vida consiste de implementación, pruebas y despliegue.
+Para cada implementación se realizaran pruebas unitarias que vefiquen el correcto funcionamiento. Además, a cada nueva implementación se le harán pruebas de integración. Cada nueva implementación deberá cumplir con las pruebas unitarias y de integración correspondientes antes de ser acoplado al programa principal. Una vez se hayan realizado los pasos anteriores se configurara la infraestructura necesaria, como lo es los balanceadores de carga, bases de datos, etc.
+### Roadmap
+A continuación se muestra un esquema general de las tareas más importantes y su secuancialidad
+![Roadmap drawio](https://github.com/Yorbre25/P3SOA_MY_RESTaurant_2.0/assets/62673860/8f090d8e-7699-42ab-8808-b8f3c0f0920b)
