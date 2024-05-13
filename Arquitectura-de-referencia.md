@@ -8,7 +8,7 @@ Se trabajará con los siguientes tipos de servicios
 - De infraestructura: Ofrecen funcionalidades relacionadas con la infraestructura tecnológica subyacente, como servicios de autenticación, autorización, gestión de sesiones, registro y supervisión. 
 - De presentación: Se encarga de interactuar directamente con los usuarios finales a través de la interfaz 
 ### Interfaces requeridas***
-Cada servicio deberá comunicarse a través del estandar REST
+Cada servicio deberá comunicarse a través del estandar REST por medio de un bus de comunicación. Para la implementación del bus se utilizará sub/pub de google cloud. Este bus de comunicación se encargará de comunicar todos los servicios excepto el backend y frontend
 ### Modelo de información semántica de alto nivel
 La aplicación necesita guardar un registro de sus usuarios (Nombre, correo, contraseña) y el nivel de privilegios. Además, la aplicación debe guardar las reservaciones por usuario y un menu del local.
 Puede que se necesite compartir el nivel de privilegio del usuario entre los diferentes servicios, como por ejemplo entre el sistema de reserva y el sistema de registro de usuarios.
@@ -22,6 +22,10 @@ Puede que se necesite compartir el nivel de privilegio del usuario entre los dif
 A continuación se esquematizan las principales funciones del sistema
 ![ModeloComercial drawio](https://github.com/Yorbre25/P3SOA_MY_RESTaurant_2.0/assets/62673860/cf2ca238-064b-4697-afcf-9cd6d92b7300)
 ### Proceso de identificación, especificación y diseño de servicios
+- Análisis de Requerimientos: El equipo de desarrollo colabora con los propietarios del restaurante para identificar los requisitos clave del sistema, como la capacidad de gestionar reservaciones, mostrar el menú en línea y garantizar la seguridad de los datos del cliente.
+- Diseño de la Arquitectura: Se diseña una arquitectura orientada a servicios que separa las funcionalidades del sistema en componentes independientes y reutilizables. Cada servicio se desarrolla y despliega de manera independiente, lo que permite una mayor flexibilidad y escalabilidad.
+- Desarrollo Iterativo: El equipo de desarrollo sigue un enfoque iterativo para construir y probar cada uno de los servicios por separado. Se utilizan tecnologías modernas y frameworks adecuados para garantizar un desarrollo eficiente y de alto rendimiento.
+- Integración y Pruebas: Una vez que todos los servicios individuales están completos, se integran para formar el sistema completo. Se realizan pruebas exhaustivas para garantizar que todos los componentes funcionen correctamente juntos y cumplan con los requisitos del restaurante.
 ### Proceso del ciclo de vida de la arquitectura
 El ciclo de vida consiste de implementación, pruebas y despliegue.
 Para cada implementación se realizaran pruebas unitarias que vefiquen el correcto funcionamiento. Además, a cada nueva implementación se le harán pruebas de integración. Cada nueva implementación deberá cumplir con las pruebas unitarias y de integración correspondientes antes de ser acoplado al programa principal. Una vez se hayan realizado los pasos anteriores se configurara la infraestructura necesaria, como lo es los balanceadores de carga, bases de datos, etc.
