@@ -7,7 +7,7 @@ Se trabajará con los siguientes tipos de servicios
 - De acceso: Facilitan el acceso a recursos y funcionalidades específicas de sistemas externos o legados.
 - De infraestructura: Ofrecen funcionalidades relacionadas con la infraestructura tecnológica subyacente, como servicios de autenticación, autorización, gestión de sesiones, registro y supervisión. 
 - De presentación: Se encarga de interactuar directamente con los usuarios finales a través de la interfaz 
-### Interfaces requeridas***
+### Interfaces requeridas
 Cada servicio deberá comunicarse a través del estandar REST por medio de un bus de comunicación. Para la implementación del bus se utilizará sub/pub de google cloud. Este bus de comunicación se encargará de comunicar todos los servicios excepto el backend y frontend
 ### Modelo de información semántica de alto nivel
 La aplicación necesita guardar un registro de sus usuarios (Nombre, correo, contraseña) y el nivel de privilegios. Además, la aplicación debe guardar las reservaciones por usuario y un menu del local.
@@ -20,7 +20,7 @@ Puede que se necesite compartir el nivel de privilegio del usuario entre los dif
 ![Servicios_RESTaurant_2 0 drawio](https://github.com/Yorbre25/P3SOA_MY_RESTaurant_2.0/assets/62673860/0b5463ef-31ad-4cf7-9d79-e7a89701f4f3)
 ### Modelo comercial de alto nivel
 A continuación se esquematizan las principales funciones del sistema
-![ModeloComercial drawio](https://github.com/Yorbre25/P3SOA_MY_RESTaurant_2.0/assets/62673860/cf2ca238-064b-4697-afcf-9cd6d92b7300)
+![ModeloComercial drawio (1)](https://github.com/Yorbre25/P3SOA_MY_RESTaurant_2.0/assets/62673860/37181353-3466-4242-87d6-3ef5e8806f05)
 ### Proceso de identificación, especificación y diseño de servicios
 - Análisis de Requerimientos: El equipo de desarrollo colabora con los propietarios del restaurante para identificar los requisitos clave del sistema, como la capacidad de gestionar reservaciones, mostrar el menú en línea y garantizar la seguridad de los datos del cliente.
 - Diseño de la Arquitectura: Se diseña una arquitectura orientada a servicios que separa las funcionalidades del sistema en componentes independientes y reutilizables. Cada servicio se desarrolla y despliega de manera independiente, lo que permite una mayor flexibilidad y escalabilidad.
