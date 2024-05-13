@@ -20,6 +20,8 @@ Puede que se necesite compartir el nivel de privilegio del usuario entre los dif
 ![Servicios_RESTaurant_2 0 drawio](https://github.com/Yorbre25/P3SOA_MY_RESTaurant_2.0/assets/62673860/0b5463ef-31ad-4cf7-9d79-e7a89701f4f3)
 ### Modelo comercial de alto nivel
 A continuación se esquematizan las principales funciones del sistema
+
+
 ![ModeloComercial drawio (1)](https://github.com/Yorbre25/P3SOA_MY_RESTaurant_2.0/assets/62673860/37181353-3466-4242-87d6-3ef5e8806f05)
 ### Proceso de identificación, especificación y diseño de servicios
 - Análisis de Requerimientos: El equipo de desarrollo colabora con los propietarios del restaurante para identificar los requisitos clave del sistema, como la capacidad de gestionar reservaciones, mostrar el menú en línea y garantizar la seguridad de los datos del cliente.
