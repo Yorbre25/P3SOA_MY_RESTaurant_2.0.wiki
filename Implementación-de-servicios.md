@@ -225,7 +225,6 @@ It is worth mentioning that when sending inputs, this service performs input val
 ## Function in the system
 In the following image you can see the request's flow in which the function participates. In this case this functions its called when a suggestion its requested by the frontend to the backend. As you can see in the figure, the only service the recommendation services interacts in a direct way its the backend. 
 As discussed previously the recommendation service, given the restaurant menu, and the selected inputs by sent by the front end, shows the menu suggested for consumption 
-![recommendation_flow](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/54720338/354487cb-9ae1-4806-a7cd-46ca0de105b5)
 
 
 ### Sentiment Analysis 
@@ -250,5 +249,3 @@ input type validation its applied. The review key must exist and the value must 
 ## Function in the system
 
 The following figure show the flow that the system follows once a front end request for a review's sentiment analysis. As reflected in the image, the API service only has direct interaction with the Sentiment Analysis AI model and the backend
-
-![sentiment_analysis_flow](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/54720338/305a9f4a-1abb-44de-a4f8-559af3e67141)
