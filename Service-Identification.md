@@ -21,4 +21,4 @@ Implement a service bus for integrating services through standard messaging.
 * Key Features:
 * * Personalized Recommendations: Analyze user data and preferences to suggest dishes.
 * * Dynamic Updating: Recommendations update based on seasonal ingredients, availability, and trending dishes.
-* *Integration with Reservation System: Offers meal suggestions when users are booking a reservation.
+* * Integration with Reservation System: Offers meal suggestions when users are booking a reservation.
