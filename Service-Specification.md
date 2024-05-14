@@ -43,10 +43,6 @@
   - **Description**: Cancel a reservation.
   - **Input**: `Id`
   - **Output**: `status`
-- **DELETE /cancel**
-  - **Description**: Cancel a reservation.
-  - **Input**: `reservationId`
-  - **Output**: `status`
 
 ### Usage
 - Used by users to manage reservations and by admins to oversee all bookings.
@@ -65,7 +61,7 @@
   - **Output**: `dishes`
 
 ### Usage
-- Offers personalized dish recommendations to enhance user experience during reservation.
+- Offers personalized dish recommendations.
 
 ### Dependencies
 - **Database Service**: Accesses user preferences and historical order data.
