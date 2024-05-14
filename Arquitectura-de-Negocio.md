@@ -59,3 +59,11 @@ Medición de Resultados:
 * Uso de recursos: Se evaluará la eficiencia en la asignación de recursos como personal y suministros, comparando datos antes y después de la implementación del sistema.
 * Datos de clientes: Se monitoreará la precisión y la integridad de la información almacenada en el sistema sobre los clientes, incluidas sus preferencias gastronómicas, y comentarios de retroalimentación.
 * Utilización del espacio físico: Se medirá la capacidad máxima y el nivel de comodidad de los clientes, buscando un equilibrio óptimo entre la capacidad y la experiencia del cliente.
+
+Capacidades E Info Requeridas:
+
+Datos de Clientes: Se necesita información sobre los clientes, preferencias gastronómicas, historial de visitas, comentarios y datos de contacto.
+Datos de Ventas: Es necesario recopilar datos sobre las ventas, incluyendo volumen, productos más vendidos y tendencias de consumo.
+Datos de Personal: Se requiere información sobre el personal, incluyendo horarios de trabajo, roles y responsabilidades.
+Datos de Inventario: Se necesitan datos sobre el inventario de alimentos y suministros, incluyendo niveles de existencias y fechas de vencimiento.
+Datos de Operaciones: Información sobre el rendimiento operativo del restaurante, incluyendo tiempos de espera, eficiencia del servicio y utilización del espacio físico (Cantidad de mesas disponibles y cuantas personas caben por mesa)
