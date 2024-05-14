@@ -67,3 +67,21 @@ Capacidades E Info Requeridas:
 - Datos de Personal: Se requiere información sobre el personal, incluyendo horarios de trabajo, roles y responsabilidades.
 - Datos de Inventario: Se necesitan datos sobre el inventario de alimentos y suministros, incluyendo niveles de existencias y fechas de vencimiento.
 - Datos de Operaciones: Información sobre el rendimiento operativo del restaurante, incluyendo tiempos de espera, eficiencia del servicio y utilización del espacio físico (Cantidad de mesas disponibles y cuantas personas caben por mesa)
+
+Procesos y Servicios Necesarios:
+
+-Gestión Del Menu: Implementación de un proceso eficiente para aprovechar de la mejor manera la combinación de los items del producto 
+-Gestión de Reservas: Desarrollo de un proceso para gestionar las reservas de mesas, asegurando una asignación óptima del espacio físico y una experiencia fluida para los clientes.
+Servicios:
+
+- Servicio de Atención al Cliente: Ofrecimiento de un servicio de atención al cliente excepcional, brindando asistencia personalizada y respondiendo de manera proactiva a las necesidades y comentarios de los clientes.
+- Servicio de Retroalimentación: Implementación de servicios y canales para recopilar y gestionar la retroalimentación de los clientes, permitiendo una comunicación bidireccional efectiva y la mejora continua del servicio.
+
+
+Alineación con Estrategias y Objetivos de Negocio:
+La implementación de estos procesos y servicios se alinea directamente con los objetivos y estrategias del negocio, ya que contribuyen a mejorar la experiencia del cliente, optimizar la eficiencia operativa y mantener un registro confiable de clientes y operaciones. Al proporcionar una atención excepcional, una gestión eficiente de pedidos y reservas, así como canales efectivos de retroalimentación, el restaurante busca aumentar las ventas, la satisfacción del cliente y la rentabilidad del negocio, cumpliendo así con su misión de ofrecer una experiencia gastronómica única y memorable.
+
+
+Aplicaciones Existentes:
+La aplicación existente provee de un menú interactivo, que incluye funciones para recomendación de comida y gestión parcial de reservas. La aplicación también cuenta con un feedback view que utiliza Google Cloud Natural Language API para analizar el sentimiento del usuario. Esta no contiene ninguna funcionalidad que permita administrar cuentas de usuario ni servicio de autenticación.
+Estás funcionalidades básicas están contenidas en Google Cloud utilizando una especie de arquitectura orientada a microservicios.
