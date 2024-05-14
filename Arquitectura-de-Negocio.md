@@ -6,13 +6,13 @@ El negocio fue fundado recientemente, a inicios del año 2024, esto implica que 
 
 
 Objetivos y Metas:
-Incrementar las ventas y la satisfacción del cliente promoviendo la combinación de platillos de alta calidad para generar experiencias únicas en el paladar. De esta forma, se crea una experiencia gastronómica memorable para los clientes, donde puedan explorar una variedad de sabores y texturas al combinar diferentes elementos del menú.
+* Incrementar las ventas y la satisfacción del cliente promoviendo la combinación de platillos de alta calidad para generar experiencias únicas en el paladar. De esta forma, se crea una experiencia gastronómica memorable para los clientes, donde puedan explorar una variedad de sabores y texturas al combinar diferentes elementos del menú.
 
-Optimizar la eficiencia operativa reduciendo los tiempos de espera, agilizar el uso de recursos y mejorando la gestión del espacio físico del local.
+* Optimizar la eficiencia operativa reduciendo los tiempos de espera, agilizar el uso de recursos y mejorando la gestión del espacio físico del local.
 
-Establecer un canal de comunicación transparente entre el personal del restaurante y los clientes, de manera tal que se permita obtener retroalimentación y sugerencias de cómo mejorar el actual servicio brindado.
+* Establecer un canal de comunicación transparente entre el personal del restaurante y los clientes, de manera tal que se permita obtener retroalimentación y sugerencias de cómo mejorar el actual servicio brindado.
 
-Mantener un registro confiable de clientes y demás elementos del restaurante para obtener datos estadísticos precisos y tener un control efectivo sobre el rendimiento y desempeño del negocio y el servicio brindado.
+* Mantener un registro confiable de clientes y demás elementos del restaurante para obtener datos estadísticos precisos y tener un control efectivo sobre el rendimiento y desempeño del negocio y el servicio brindado.
 
 
 
@@ -20,35 +20,35 @@ Mantener un registro confiable de clientes y demás elementos del restaurante pa
 
 
 Resultados Necesarios:
-Incremento en las ventas y satisfacción del cliente:
+* Incremento en las ventas y satisfacción del cliente:
 Aumento en el volumen de ventas reflejado en un crecimiento en los ingresos.
 Mejora en las calificaciones de satisfacción del cliente a través de comentarios positivos.
 Mayor número de clientes recurrentes y recomendaciones boca a boca.
-Optimización de la eficiencia operativa:
+* Optimización de la eficiencia operativa:
 Reducción significativa en los tiempos de espera tanto para la atención como para la entrega de alimentos.
 Mejor aprovechamiento de los recursos disponibles, como el personal y los suministros.
 Utilización más eficiente del espacio físico del local para maximizar la capacidad y comodidad de los clientes.
-Establecimiento de un canal de comunicación efectivo:
+* Establecimiento de un canal de comunicación efectivo:
 Implementación de sistemas de retroalimentación accesibles e intuitivos para los clientes.
 Creación de un ambiente acogedor y abierto que fomente la comunicación entre el personal y los clientes.
 Respuesta proactiva a las opiniones y sugerencias de los clientes para mejorar continuamente el servicio brindado.
-Mantenimiento de un registro confiable:
+* Mantenimiento de un registro confiable:
 Registro actualizado de clientes que incluya información relevante como preferencias gastronómicas, reviews y datos de contacto.
 Análisis regular de los datos recopilados para identificar tendencias, oportunidades de mejora y áreas de crecimiento potencial.
 
 
 Estrategia de Logro:
-Incremento en las ventas y satisfacción del cliente:
+* Incremento en las ventas y satisfacción del cliente:
 Desarrollar un menú diversificado y creativo que promueva la combinación de platillos para ofrecer experiencias culinarias únicas y memorables.
 Capacitar al personal en servicio al cliente y atención personalizada para garantizar una experiencia excepcional en cada visita.
-Optimización de la eficiencia operativa:
+* Optimización de la eficiencia operativa:
 Revisar y ajustar los procesos internos, incluyendo la preparación de alimentos, el servicio de mesa y la gestión de reservas, para reducir los tiempos de espera y aumentar la productividad.
 Implementar tecnología adecuada, como sistemas de gestión de recomendaciones y reservas, para agilizar las operaciones y optimizar el uso de recursos.
 Realizar una planificación cuidadosa del espacio físico del local para maximizar la capacidad y comodidad de los clientes sin comprometer la eficiencia del servicio.
-Establecimiento de un canal de comunicación efectivo:
+* Establecimiento de un canal de comunicación efectivo:
 Crear un punto de contacto centralizado para la retroalimentación de los clientes, como encuestas en línea, buzones de sugerencias y perfiles en redes sociales, para facilitar la comunicación bidireccional.
 Fomentar una cultura organizacional que valore la retroalimentación y la transparencia, alentando al personal a escuchar activamente las opiniones de los clientes y responder de manera proactiva a sus necesidades y expectativas.
-Mantenimiento de un registro confiable:
+* Mantenimiento de un registro confiable:
 Implementar un sistema de gestión de clientes robusto que permita almacenar y analizar datos relevantes, como historiales de visitas, preferencias de platillos y comentarios de los clientes.
 Utilizar esta información para identificar oportunidades de mejora y áreas de enfoque para el crecimiento del negocio.
 
