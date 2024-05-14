@@ -7,11 +7,12 @@ En este caso se deben de considerar elementos básicos en dicha herramienta
 * Topic: Constituye el elemento base, correspondiento por decirlo asi, al punto donde las request de todos los publisher llegan, en este caso, despues de llegar a este elemento, se introducen en una cola posterior, para luego ser repartida a cada uno de los suscriptores
 * Filtro: En este caso, el filtro significa cuales de las solicitudes almacenadas se redirigiran a cada uno de los suscriptores
 * Suscriptores: Son aquellos que finalmente realizan el procesamiento de las solicitudes
+* Schema: Es un formato que deben de seguir las solicitudes ingresadas al topic, si el schema no se cumple la solicitud es rechazada
 
 ### Tipos de suscriptores
 * Push: En este caso a este tipo de suscriptores la cola de forma automatica, al recibir la solicitud, envia dicha suscripcion a un endpoint especificado, en nuestro caso, en el diagrama se representara con un color verde
 * Pull: En este caso, como su nombre lo indica, el suscriber debe de realizar la solicitud de pull a la cola por si mismo. En este caso se representaran en color rojo
-* Schema: Es un formato que deben de seguir las solicitudes ingresadas al topic, si el schema no se cumple la solicitud es rechazada
+
 
 ## Nuestra solución
 En este caso, para nuestra solución se genera un bus y una serie de suscripciones con cada uno de los distintos filtros especificados, por otro lado, los suscriptores corresponden a cada una de las funciones seleccionadas, particularmente, cabe resaltar que las funciones de auth no se realizaron mediante esto
