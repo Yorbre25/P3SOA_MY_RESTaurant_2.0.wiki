@@ -28,17 +28,20 @@
 
 ### Service Interface
 **Endpoint**: `/api/reservations`
-- **GET /availability**
-  - **Description**: Check table availability.
-  - **Input**: `date`, `time`
-  - **Output**: `availability`
-- **POST /book**
+- **GET /all-reservations**
+  - **Description**: Get all current reservations. 
+  - **Output**: `reservations`
+- **GET /reservations-for-user**
+  - **Input**: `userId`
+  - **Description**: Get all current reservations. 
+  - **Output**: `reservations`
+- **POST /reserve-function**
   - **Description**: Make a reservation.
   - **Input**: `userId`, `date`, `time`, `numberOfPeople`
   - **Output**: `reservationId`, `status`
-- **PUT /edit**
-  - **Description**: Modify an existing reservation.
-  - **Input**: `reservationId`, `newDate`, `newTime`, `newNumberOfPeople`
+- **POST /cancel-reservation**
+  - **Description**: Cancel a reservation.
+  - **Input**: `Id`
   - **Output**: `status`
 - **DELETE /cancel**
   - **Description**: Cancel a reservation.
