@@ -10,3 +10,38 @@ Sirve para iniciar sesión en el restaurante
     "password": "123456"
 }
 ```
+#### Output
+```
+{
+    "user": {
+        "uid": ,
+        "email": ,
+        "emailVerified": ,
+        "isAnonymous": ,
+        "providerData": [
+            {
+                "providerId":,
+                "uid":,
+                "displayName":,
+                "email":,
+                "phoneNumber":,
+                "photoURL":
+            }
+        ],
+        "stsTokenManager": {
+            "refreshToken":,
+            "accessToken":,
+            "expirationTime":
+        },
+        "createdAt":,
+        "lastLoginAt": ,
+        "apiKey": ,
+        "appName": 
+    },
+    "isAdmin":
+}
+```
+#### Error Messages
+- Error code 401: Invalid credentials
+- Error code 400: Invalid email
+- Error code 500: Internal server error
