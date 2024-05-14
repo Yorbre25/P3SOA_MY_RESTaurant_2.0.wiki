@@ -54,3 +54,7 @@ Utilizar esta información para identificar oportunidades de mejora y áreas de 
 
 
 Medición de Resultados:
+* Volumen de ventas: Se medirá el aumento porcentual en los ingresos del restaurante después de la implementación del sistema, utilizando datos históricos como referencia.
+* Calificaciones de satisfacción del cliente: Se recopilarán y analizarán comentarios y calificaciones de clientes a través de la plataforma, buscando un incremento en las valoraciones positivas.
+* Uso de recursos: Se evaluará la eficiencia en la asignación de recursos como personal y suministros, comparando datos antes y después de la implementación del sistema.
+* Datos de clientes: Se monitoreará la precisión y la integridad de la información almacenada en el sistema sobre los clientes, incluidas sus preferencias gastronómicas, y comentarios de retroalimentación.
