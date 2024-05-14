@@ -130,3 +130,53 @@ Convierte un usuario existente en admin
 #### Error Messages
 - Error code 404: User not found
 - Error code 500: Internal server error
+
+
+## updateReservation
+Updates an existing reservation by sending updated reservation details to the backend API.
+
+### Input
+
+```
+{
+  "User_id": "string",
+  "Id": "string",
+  "Date": "string",
+  "Time": "string",
+  "Number_of_people": "number"
+}
+```
+
+### Response
+- Success: Returns a confirmation message or object indicating successful update.
+- Error: Returns an error object detailing what went wrong during the request.
+
+### loadReservations
+Loads all reservations for admins.
+
+## deleteReservation 
+Deletes a specific reservation using its ID.
+
+### Input
+```
+{
+  "ID": reservationId
+}
+```
+### Response
+- Success: Returns a confirmation message or object indicating the reservation has been successfully deleted.
+- Error: Returns an error object detailing what went wrong during the request.
+
+## getReservationsFromUser
+Description
+Fetches reservations specific to a user using their unique identifier.
+
+### Input 
+```
+{
+  "User_id": userId
+}
+```
+### Response
+- Success: Returns a list of reservation objects specific to the user.
+- Error: Returns an error object detailing what went wrong during the request.
