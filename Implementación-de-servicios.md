@@ -92,3 +92,41 @@ Registra a un nuevo usuario utilizando firebase auth
 - Error code 401: Invalid credentials
 - Error code 400: Missing email / Missing password / Weak password
 - Error code 500: Internal server error
+
+### ResetPassword
+Envía un correo al usuario para cambiar su contraseña. Utiliza las funciones de firebase Auth para esto.
+#### Input
+
+```
+{
+    "email": "email@gmail.com",
+}
+```
+#### Output
+```
+{
+ "message": "email sent"
+}
+```
+#### Error Messages
+- Error code 400: Invalid email/ Missing email
+- Error code 500: Internal server error
+
+### PromoteToAdmin
+Convierte un usuario existente en admin
+#### Input
+
+```
+{
+    "email": "email@gmail.com",
+}
+```
+#### Output
+```
+{
+    "message": "User is now admin"
+}
+```
+#### Error Messages
+- Error code 404: User not found
+- Error code 500: Internal server error
