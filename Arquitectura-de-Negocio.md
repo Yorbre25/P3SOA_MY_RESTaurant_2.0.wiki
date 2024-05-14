@@ -62,8 +62,8 @@ Medición de Resultados:
 
 Capacidades E Info Requeridas:
 
-Datos de Clientes: Se necesita información sobre los clientes, preferencias gastronómicas, historial de visitas, comentarios y datos de contacto.
-Datos de Ventas: Es necesario recopilar datos sobre las ventas, incluyendo volumen, productos más vendidos y tendencias de consumo.
-Datos de Personal: Se requiere información sobre el personal, incluyendo horarios de trabajo, roles y responsabilidades.
-Datos de Inventario: Se necesitan datos sobre el inventario de alimentos y suministros, incluyendo niveles de existencias y fechas de vencimiento.
-Datos de Operaciones: Información sobre el rendimiento operativo del restaurante, incluyendo tiempos de espera, eficiencia del servicio y utilización del espacio físico (Cantidad de mesas disponibles y cuantas personas caben por mesa)
+- Datos de Clientes: Se necesita información sobre los clientes, preferencias gastronómicas, historial de visitas, comentarios y datos de contacto.
+- Datos de Ventas: Es necesario recopilar datos sobre las ventas, incluyendo volumen, productos más vendidos y tendencias de consumo.
+- Datos de Personal: Se requiere información sobre el personal, incluyendo horarios de trabajo, roles y responsabilidades.
+- Datos de Inventario: Se necesitan datos sobre el inventario de alimentos y suministros, incluyendo niveles de existencias y fechas de vencimiento.
+- Datos de Operaciones: Información sobre el rendimiento operativo del restaurante, incluyendo tiempos de espera, eficiencia del servicio y utilización del espacio físico (Cantidad de mesas disponibles y cuantas personas caben por mesa)
