@@ -58,3 +58,4 @@ Medición de Resultados:
 * Calificaciones de satisfacción del cliente: Se recopilarán y analizarán comentarios y calificaciones de clientes a través de la plataforma, buscando un incremento en las valoraciones positivas.
 * Uso de recursos: Se evaluará la eficiencia en la asignación de recursos como personal y suministros, comparando datos antes y después de la implementación del sistema.
 * Datos de clientes: Se monitoreará la precisión y la integridad de la información almacenada en el sistema sobre los clientes, incluidas sus preferencias gastronómicas, y comentarios de retroalimentación.
+* Utilización del espacio físico: Se medirá la capacidad máxima y el nivel de comodidad de los clientes, buscando un equilibrio óptimo entre la capacidad y la experiencia del cliente.
